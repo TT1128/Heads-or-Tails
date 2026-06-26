@@ -1,0 +1,19 @@
+public class coin{
+    public static void main(String[] args) {
+        int head = 0;
+        int tail = 0;
+        System.out.println("Tossing a coin...");
+        for(int i=0; i<3; i++){
+            int bool = (int)(Math.random()*2);
+            if(bool == 0){
+                System.out.println("Round " + (i+1) + ": Heads");
+                head++;
+            } else {
+                System.out.println("Round " + (i+1) + ": Tails");
+                tail++;
+            }
+        }
+        System.out.println("Heads: " + head + ", Tails: " + tail);
+
+    }
+}
